@@ -47,6 +47,11 @@ All artifacts are provided as **PDF files** and are available directly in the **
 - 📊 **[planilha_questionarios_professores.xsl](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Raw data**  
   Spreadsheet containing responses to questionnaires administered to faculty members.
 
+🟢Research Ethics Approval:
+- ☑️ **Research Ethics Committee (REC) Approval Report – CAAE: 02666626.8.0000.5188.**
+
+
+
 ---
 
 ## 🔁 Reproducibility
