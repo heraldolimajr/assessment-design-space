@@ -17,9 +17,10 @@ All artifacts are available directly in the **root directory** of this repositor
 🟢 Final interactive version of the proposed design space:
 
 - 💻 **[index.html](https://heraldolimajr.github.io/assessment-design-space) - Design Space for Collaborative Learning Assessment in Software Engineering Projects**  
+- 💻 **[designSpaceFinal.png](https://github.com/heraldolimajr/assessment-design-space/blob/main/designSpaceFinal.png) - Image of the final version of the design space**  
 
 <p align="center">
-  <img src="imagens/designSpaceFinal.png"
+  <img src="designSpaceFinal.png"
        alt="Design space para avaliação da aprendizagem colaborativa, organizado em 12 dimensões e quatro categorias"
        width="850">
 </p>
