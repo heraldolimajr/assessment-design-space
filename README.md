@@ -27,13 +27,13 @@ All artifacts are available directly in the **root directory** of this repositor
 
 🟢Data from the study selection and data extraction processes in the systematic mapping study:
 
-- 📄 **[busca1_etapa1_triagem.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/dados_etapa1_triagem.pdf) - Initial Screening (Titles and Abstracts)**  
+- 📄 **[busca1_etapa1_triagem.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/busca1_etapa1_triagem.pdf) - Initial Screening (Titles and Abstracts)**  
   PDF files containing the spreadsheets used during the first screening phase, including inclusion/exclusion decisions and duplicate removal.
 
-- 📄 **[busca1_etapa2_analise_detalhada.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/dados_etapa2_analise_detalhada.pdf) - Full-Text Screening (Detailed Analysis)**  
+- 📄 **[busca1_etapa2_analise_detalhada.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/busca1_etapa2_analise_detalhada.pdf) - Full-Text Screening (Detailed Analysis)**  
   PDF files with the results of the full-text reading phase, including inclusion/exclusion decisions.
 
-- 📄 **[busca1_etapa3_extracao.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/dados_etapa3_extracao.pdf) - Data Extraction**  
+- 📄 **[busca1_etapa3_extracao.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/busca1_etapa3_extracao.pdf) - Data Extraction**  
   PDF files corresponding to the data extraction forms and the extracted dataset from the selected primary studies.
 
 - 📄 **[busca2_etapa1_triagem.pdf](https://github.com/heraldolimajr/assessment-design-space/blob/main/busca2_etapa1_triagem.pdf) - Initial Screening (Titles and Abstracts)**  
