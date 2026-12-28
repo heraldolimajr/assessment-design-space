@@ -14,10 +14,12 @@ All artifacts are provided as **PDF files** and are available directly in the **
 
 ## 📂 Repository Organization
 
-Final interactive version of the proposed design space:
-- 📄 **[index.html](https://heraldolimajr.github.io/assessment-design-space) - Design Space for Collaborative Learning Assessment in Software Engineering Projects**  
+🟢 Final interactive version of the proposed design space:
 
-Data from the study selection and data extraction processes in the systematic mapping study:
+- 💻 **[index.html](https://heraldolimajr.github.io/assessment-design-space) - Design Space for Collaborative Learning Assessment in Software Engineering Projects**  
+
+
+🟢Data from the study selection and data extraction processes in the systematic mapping study:
 
 - 📄 **[busca1_etapa1_triagem.pdf](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa1_triagem.pdf) - Initial Screening (Titles and Abstracts)**  
   PDF files containing the spreadsheets used during the first screening phase, including inclusion/exclusion decisions and duplicate removal.
@@ -37,11 +39,10 @@ Data from the study selection and data extraction processes in the systematic ma
 - 📄 **[busca2_etapa3_extracao.pdf](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Data Extraction**  
   PDF files corresponding to the data extraction forms and the extracted dataset from the selected primary studies.
 
-Data collected through questionnaires administered to faculty members:
-- 📄 **[planilha_questionarios_professores.xsl](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Raw data**  
+
+🟢 Data collected through questionnaires administered to faculty members:
+- 📊 **[planilha_questionarios_professores.xsl](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Raw data**  
   Spreadsheet containing responses to questionnaires administered to faculty members and the preliminary version of the design space developed based on the SMS..
-
-
 
 ---
 
