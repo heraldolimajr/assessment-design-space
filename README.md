@@ -18,6 +18,11 @@ All artifacts are available directly in the **root directory** of this repositor
 
 - 💻 **[index.html](https://heraldolimajr.github.io/assessment-design-space) - Design Space for Collaborative Learning Assessment in Software Engineering Projects**  
 
+<p align="center">
+  <img src="imagens/designSpaceFinal.png"
+       alt="Design space para avaliação da aprendizagem colaborativa, organizado em 12 dimensões e quatro categorias"
+       width="850">
+</p>
 
 🟢Data from the study selection and data extraction processes in the systematic mapping study:
 
@@ -41,7 +46,7 @@ All artifacts are available directly in the **root directory** of this repositor
 
 
 🟢 Data collected through questionnaires administered to faculty members:
-- 📋 **[questionario_validacao.html](https://github.com/heraldolimajr/assessment-design-space/blob/main/questionario_validacao.html) - Questionnaires**  
+- 📋 **[questionario_validacao.html](https://heraldolimajr.github.io/assessment-design-space/questionario_validacao.html) - Questionnaires**  
   Questionnaires administered to faculty members and the preliminary version of the design space developed based on the SMS.
   
 - 📊 **[planilha_questionarios_professores.xsl](https://github.com/heraldolimajr/assessment-design-space/blob/main/respostas_questionarios.xlsx) - Raw data**  
