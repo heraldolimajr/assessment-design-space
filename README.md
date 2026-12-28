@@ -1,6 +1,6 @@
-# Systematic Mapping Study – Raw Data and Artifacts
+# Beyond the Group Grade: A Design Space for Assessing Learning in Collaborative Software Engineering Education Projects (Raw Data and Artifacts)
 
-This repository provides the complete set of raw data and supporting artifacts associated with the Systematic Mapping Study (SMS) **"Assessment Strategies in Collaborative Projects in Software Engineering Education: A Systematic Mapping Study"**, submitted to 40th Brazilian Symposium on Software Engineering - 2026. Its purpose is to ensure transparency, reproducibility, and openness throughout the research process.
+This repository provides the complete set of raw data and supporting artifacts associated with the study **"Beyond the Group Grade: A Design Space for Assessing Learning in Collaborative Software Engineering Education Projects"**. Its purpose is to ensure transparency, reproducibility, and openness throughout the research process.
 
 ---
 
@@ -8,7 +8,7 @@ This repository provides the complete set of raw data and supporting artifacts a
 
 The materials available here document all stages of the study, from the initial screening of studies to the final data extraction.
 
-All artifacts are provided as **PDF files** and are available directly in the **root directory** of this repository to facilitate access and anonymous review.
+All artifacts are available directly in the **root directory** of this repository to facilitate access and anonymous review.
 
 ---
 
