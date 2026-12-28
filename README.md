@@ -41,8 +41,11 @@ All artifacts are provided as **PDF files** and are available directly in the **
 
 
 🟢 Data collected through questionnaires administered to faculty members:
+- 📋 **[questionario_validacao.html](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Questionnaires**  
+  Questionnaires administered to faculty members and the preliminary version of the design space developed based on the SMS.
+  
 - 📊 **[planilha_questionarios_professores.xsl](https://github.com/heraldolimajr/msl_sbes_2026/blob/main/dados_etapa3_extracao.pdf) - Raw data**  
-  Spreadsheet containing responses to questionnaires administered to faculty members and the preliminary version of the design space developed based on the SMS..
+  Spreadsheet containing responses to questionnaires administered to faculty members.
 
 ---
 
